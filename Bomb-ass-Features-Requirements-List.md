@@ -4,6 +4,7 @@
 * Open Source with GPL3 License
 * Multi-Language Support
 * Multiple Lobbies
+* Mobile & Desktop Support
 
 ## Singing Screen
 * Song plays from the beginning
